@@ -1,1 +1,1 @@
-Welcome to the curly-templates wiki!
+[Storing Templates In The Database](https://github.com/zendesk/curly/wiki/Storing-Templates-In-The-Database)
