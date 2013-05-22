@@ -37,8 +37,11 @@ class Posts::ShowPresenter < Curly::Presenter
     @post.title
   end
 end
+```
+
 The resolver is the final part, and can be a bit tricky:
 
+```ruby
 # app/models/custom_template_resolver.rb
 class CustomTemplateResolver < ActionView::Resolver
   def find_templates(name, prefix, partial, details)
