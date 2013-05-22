@@ -1,4 +1,4 @@
-Say you allow your users to have a custom template for posts/show. Prepend a template resolver to your view path using prepend_view_path:
+Say you allow your users to have a custom template for `posts/show`. Prepend a template resolver to your view path using `prepend_view_path`:
 
 ```ruby
 # app/controllers/posts_controller.rb
