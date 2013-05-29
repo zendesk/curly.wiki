@@ -1,1 +1,2 @@
-[Storing Templates In The Database](https://github.com/zendesk/curly/wiki/Storing-templates-in-a-database)
+- [[Storing templates in the database]]
+- [[Working with forms]]
