@@ -1,2 +1,3 @@
+- [[Using Curly for layouts]]
 - [[Storing templates in the database]]
 - [[Working with forms]]
