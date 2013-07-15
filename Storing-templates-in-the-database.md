@@ -3,7 +3,7 @@ Say you allow your users to have a custom template for `posts/show`. Prepend a t
 ```ruby
 # app/controllers/posts_controller.rb
 class PostsController < ApplicationController
-  prepend_view_path CustomTemplateResolver
+  prepend_view_path CustomTemplateResolver.new
 
   def show
     # It's probably a good idea to have a default template at
@@ -47,7 +47,7 @@ class CustomTemplateResolver < ActionView::Resolver
   def find_templates(name, prefix, partial, details)
     account = details.fetch(:accounts).first
 
-    template = account.template
+    source = account.template
 
     name = "_#{name}" if partial
     path = [prefix, name].compact.join("/")
