@@ -66,8 +66,8 @@ class CustomTemplateResolver < ActionView::Resolver
       virtual_path: path
     }
 
-    # Return a new template object.
-    ActionView::Template.new(source, identifier, handler, details)
+    # Return a new template object wrapped in an array
+    [ActionView::Template.new(source, identifier, handler, details)]
   end
 end
 ```
