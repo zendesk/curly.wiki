@@ -4,7 +4,7 @@ Say you have a `posts/show` view with a comment form. You can break it up like t
 
 ```html
 <!-- app/views/posts/show.html.curly -->
-<h1>{{post_title}</h1>
+<h1>{{post_title}}</h1>
 
 ...
 
